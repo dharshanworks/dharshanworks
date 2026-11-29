@@ -3,27 +3,32 @@ name: Generate contribution snake
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "23 2 * * *"  # once a day (UTC)
   push:
     branches: [main]
 
 permissions:
   contents: write
 
+concurrency:
+  group: github-contribution-snake
+  cancel-in-progress: true
+
 jobs:
-  snake:
+  generate:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate light and dark snake animations
+      - name: Generate light and dark contribution snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: ${{ github.repository_owner }}
+          github_user_name: dharshanworks
+          github_token: ${{ secrets.GITHUB_TOKEN }}
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=#008bd2&color_dots=#ebedf0,#9be9f8,#40c8e0,#1677bc,#0a3e74
+            dist/github-snake-dark.svg?color_snake=#38bdf8&color_dots=#161b22,#164e63,#0891b2,#0284c7,#0369a1
 
-      - name: Publish images to output branch
+      - name: Publish snake SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output

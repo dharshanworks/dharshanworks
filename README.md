@@ -1,63 +1,155 @@
-<!-- GitHub Profile README for github.com/dharshanworks --><div align="center"><img width="100%" alt="Dharshan | Cloud and DevOps" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0066CC,100:00D4FF&height=240&section=header&text=Hi%2C%20I%27m%20Dharshan%20%F0%9F%91%8B&fontSize=45&fontColor=FFFFFF&fontAlignY=38&desc=Cloud%20%26%20DevOps%20Engineer&descSize=22&descAlignY=60&animation=fadeIn" /><a href="https://git.io/typing-svg">
-  <img alt="Animated introduction" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=00C8FF&center=true&vCenter=true&repeat=true&width=700&lines=AWS+%7C+Docker+%7C+Kubernetes;Terraform+%7C+Jenkins+%7C+ArgoCD;Automate+%E2%80%A2+Deploy+%E2%80%A2+Monitor+%E2%80%A2+Scale;Building+Cloud-Native+Solutions+%E2%98%81%EF%B8%8F" />
-</a><a href="https://github.com/dharshanworks"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://linkedin.com/in/iamdharsharnt"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://leetcode.com/u/iamdharsharnt/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+<!-- dharshanworks/dharshanworks: GitHub profile README -->
+<div align="center">
 
-<img alt="Profile views" src="https://komarev.com/ghpvc/?username=dharshanworks&style=flat-square&color=00C8FF" />
-<img alt="Followers" src="https://img.shields.io/github/followers/dharshanworks?label=Followers&style=flat-square&color=0066CC" /></div>👨‍💻 About Me
-🎓 B.Tech Information Technology student, focused on Cloud & DevOps Engineering.
+<!-- Local GIF avoids a broken third-party banner link -->
+<img src="./assets/dharshan-header.gif" alt="Dharshan — Cloud and DevOps Engineer | Animated deployment pipeline" width="100%" />
 
-☁️ Building hands-on projects with AWS, Kubernetes, CI/CD, Terraform, and observability. I enjoy taking applications from local development to repeatable cloud deployments.
-🛠️ Tech Stack
-<div align="center">☁️ Cloud & Infrastructure
-<img alt="AWS, Docker, Kubernetes, Terraform, Linux, Nginx" src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,nginx&theme=dark" />
-<img alt="EC2" src="https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white" />
-<img alt="EKS" src="https://img.shields.io/badge/EKS-FF9900?style=for-the-badge&logo=amazoneks&logoColor=white" />
-<img alt="ECR" src="https://img.shields.io/badge/ECR-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
-<img alt="S3" src="https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" />
-<img alt="IAM" src="https://img.shields.io/badge/IAM-DD344C?style=for-the-badge" />
-<img alt="VPC" src="https://img.shields.io/badge/VPC-232F3E?style=for-the-badge" />
-<img alt="CloudWatch" src="https://img.shields.io/badge/CloudWatch-FF4F8B?style=for-the-badge&logo=amazoncloudwatch&logoColor=white" />⚙️ CI/CD, GitOps & Monitoring
-<img alt="Git, GitHub, GitHub Actions, Jenkins, Prometheus, Grafana" src="https://skillicons.dev/icons?i=git,github,githubactions,jenkins,prometheus,grafana&theme=dark" />
-<img alt="Argo CD" src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" />
-<img alt="Helm" src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" />
-<img alt="ELK Stack" src="https://img.shields.io/badge/ELK_Stack-005571?style=for-the-badge&logo=elastic&logoColor=white" />
-<img alt="Docker Compose" src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" />💻 Languages & Application Development
-<img alt="Java, Python, JavaScript, TypeScript, React, Node.js, Express, FastAPI" src="https://skillicons.dev/icons?i=java,python,js,ts,react,nodejs,express,fastapi&theme=dark&perline=8" />
-🗄️ Databases & Messaging
-<img alt="PostgreSQL, MySQL, MongoDB, Redis, Kafka" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,kafka&theme=dark" /></div>🚀 Featured Projects
-<div align="center"><a href="https://github.com/dharshanworks/E-commerce-Cloud-Application">
-  <img alt="CloudCart repository card" src="https://github-readme-stats.vercel.app/api/pin/?username=dharshanworks&repo=E-commerce-Cloud-Application&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/dharshanworks/AI-KnowledgeOps-Platform">
-  <img alt="AI KnowledgeOps repository card" src="https://github-readme-stats.vercel.app/api/pin/?username=dharshanworks&repo=AI-KnowledgeOps-Platform&theme=tokyonight&hide_border=true" />
-</a></div>☁️ CloudCart — AWS EKS E-Commerce Deployment
-Containerized MERN application • Terraform infrastructure • ECR/EKS deployment • Jenkins CI/CD • ArgoCD GitOps • Prometheus/Grafana monitoring
- 
+<br />
 
-🤖 AI-KnowledgeOps — Cloud-Native AI Knowledge Platform
-FastAPI • RAG/FAISS • Kafka/Redis • Docker • AWS • Pytest • Prometheus/Grafana
+<a href="https://github.com/dharshanworks"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://linkedin.com/in/iamdharsharnt"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/iamdharsharnt/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 
-📊 GitHub Analytics
-<div align="center"><img alt="Dharshan's GitHub stats" height="165" src="https://github-readme-stats.vercel.app/api?username=dharshanworks&show_icons=true&theme=tokyonight&hide_border=true" />
-<img alt="Most used languages" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dharshanworks&layout=compact&theme=tokyonight&hide_border=true" />
-<img alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=dharshanworks&theme=tokyonight&hide_border=true" />
-<img width="96%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=dharshanworks&theme=tokyo-night&hide_border=true" /></div>🐍 Contribution Snake
-<!-- Run .github/workflows/snake.yml once to generate these SVG files on the output branch. -->
+<br /><br />
+
+<img src="https://komarev.com/ghpvc/?username=dharshanworks&style=flat-square&color=00bcd4" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/dharshanworks?style=flat-square&label=Followers&color=2563eb" alt="GitHub followers" />
+
+</div>
+
+## 👨‍💻 About Me
+
+🎓 **B.Tech Information Technology student** interested in **Cloud Computing, DevOps Engineering, operating systems, and scalable infrastructure**.
+
+☁️ I like exploring what happens behind the scenes when applications serve millions of users. I build hands-on projects around **AWS, Docker, Kubernetes, CI/CD pipelines, Terraform, GitOps, and observability**—from local development to repeatable cloud deployments.
+
+- 🔭 Building cloud-native and AI-enabled engineering projects
+- 🧠 Learning Linux, networking, Kubernetes internals, and infrastructure automation in depth
+- ⚙️ Interested in reliable deployment workflows, monitoring, and production troubleshooting
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**☁️ Cloud, Containers & Infrastructure**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,nginx&theme=dark" alt="AWS, Docker, Kubernetes, Terraform, Linux, Nginx" />
+
+<br />
+<img src="https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white" alt="Amazon EC2" />
+<img src="https://img.shields.io/badge/EKS-FF9900?style=flat-square" alt="Amazon EKS" />
+<img src="https://img.shields.io/badge/ECR-FF9900?style=flat-square" alt="Amazon ECR" />
+<img src="https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white" alt="Amazon S3" />
+<img src="https://img.shields.io/badge/IAM-DD344C?style=flat-square" alt="AWS IAM" />
+<img src="https://img.shields.io/badge/VPC-232F3E?style=flat-square" alt="Amazon VPC" />
+<img src="https://img.shields.io/badge/CloudWatch-FF4F8B?style=flat-square" alt="CloudWatch" />
+
+**⚙️ CI/CD, GitOps & Monitoring**
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,jenkins,prometheus,grafana&theme=dark" alt="Git, GitHub, GitHub Actions, Jenkins, Prometheus, Grafana" />
+
+<br />
+<img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white" alt="Argo CD" />
+<img src="https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white" alt="Helm" />
+<img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose" />
+<img src="https://img.shields.io/badge/ELK_Stack-005571?style=flat-square&logo=elastic&logoColor=white" alt="ELK Stack" />
+
+**💻 Languages & Development**
+
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,react,nodejs,express,fastapi&perline=8&theme=dark" alt="Python, Java, JavaScript, TypeScript, React, Node, Express, FastAPI" />
+
+**🗄️ Data & Messaging**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,kafka&theme=dark" alt="PostgreSQL, MySQL, MongoDB, Redis, Kafka" />
+
+</div>
+
+## 🚀 Featured Projects
+
+### ☁️ CloudCart — AWS EKS E-Commerce Deployment
+
+Containerized MERN e-commerce application with an infrastructure and deployment automation focus.
+
+`AWS` `EKS` `ECR` `Terraform` `Docker` `Jenkins` `ArgoCD` `Prometheus` `Grafana`
+
+- Containerized frontend and backend services; used ECR and EKS for Kubernetes-based deployment.
+- Used Terraform for infrastructure provisioning and Jenkins / ArgoCD for deployment workflows.
+- Explored monitoring and observability with Prometheus and Grafana.
+
+[![Source](https://img.shields.io/badge/GitHub-Source_Code-111827?style=for-the-badge&logo=github)](https://github.com/dharshanworks/E-commerce-Cloud-Application)
+[![Live](https://img.shields.io/badge/Live-Application-16a34a?style=for-the-badge&logo=vercel&logoColor=white)](https://e-commerce-cloud-application.vercel.app/)
+
+### 🤖 AI-KnowledgeOps — Cloud-Native AI Knowledge Platform
+
+AI-based document knowledge platform combining FastAPI, retrieval workflows, and cloud-native development.
+
+`FastAPI` `PostgreSQL` `Redis` `Kafka` `FAISS` `RAG` `Docker` `AWS`
+
+- Built document processing and retrieval workflows using FastAPI and retrieval-augmented generation.
+- Incorporated Redis / Kafka components and FAISS vector search.
+- Containerized services and explored automated tests and monitoring.
+
+[![Source](https://img.shields.io/badge/GitHub-Source_Code-111827?style=for-the-badge&logo=github)](https://github.com/dharshanworks/AI-KnowledgeOps-Platform)
+
+### 🛡️ AgentShield — AI Agent Release-Gate Prototype
+
+Team-built prototype for evaluating agent behavior and identifying regressions before release.
+
+`React` `FastAPI` `Python` `Pytest` `GitHub Actions` `LLM Evaluation`
+
+- Created an evaluation dashboard and synthetic test scenarios for baseline-versus-candidate agent versions.
+- Added automated testing and a CI-based release-gate workflow to surface regressions.
+- Built a working prototype to demonstrate AI-agent safety evaluation and release decisions.
+
+[![Live](https://img.shields.io/badge/Live-Prototype-0ea5e9?style=for-the-badge&logo=render&logoColor=white)](https://agentshield-frontend-3hi7.onrender.com/)
+
+## ⚡ DevOps Workflow in Motion
+
+<div align="center">
+<img src="./assets/devops-terminal.gif" alt="Animated terminal showing Docker build, Terraform apply, Kubernetes rollout and health check" width="100%" />
+</div>
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<!-- Dynamic cards are provided by third-party services and may sometimes be rate-limited. -->
+<img src="https://github-readme-stats.vercel.app/api?username=dharshanworks&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" height="160" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dharshanworks&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" height="160" />
+
+<br />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dharshanworks&theme=tokyo-night&hide_border=true" alt="GitHub activity graph" width="96%" />
+
+</div>
+
+## 🐍 Contribution Snake
+
+<!-- First run .github/workflows/snake.yml under Actions to publish the SVG files to the output branch. -->
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dharshanworks/dharshanworks/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dharshanworks/dharshanworks/output/github-snake.svg" />
-  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/dharshanworks/dharshanworks/output/github-snake.svg" />
+  <img src="https://raw.githubusercontent.com/dharshanworks/dharshanworks/output/github-snake.svg" alt="Animated GitHub contribution snake" width="100%" />
 </picture>
-</div>🏆 Achievements
-<div align="center"><img alt="Second place Pixel to Page" src="https://img.shields.io/badge/%F0%9F%A5%88_2nd_Place-Pixel_to_Page-FFD700?style=for-the-badge" />
-<img alt="Fifth place in national-level hackathon" src="https://img.shields.io/badge/%F0%9F%8F%85_5th_Place-National_Hackathon-0088CC?style=for-the-badge" />
-<img alt="AWS Cloud Practitioner Essentials" src="https://img.shields.io/badge/AWS-Cloud_Practitioner_Essentials-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
-<img alt="TCS iON Young Professional" src="https://img.shields.io/badge/TCS_iON-Young_Professional-1E88E5?style=for-the-badge" />
-<img alt="Cloud Computing Udemy" src="https://img.shields.io/badge/Udemy-Cloud_Computing-A435F0?style=for-the-badge&logo=udemy&logoColor=white" /></div>🧩 Problem Solving
-<div align="center"><a href="https://leetcode.com/u/iamdharsharnt/"><img alt="180+ LeetCode problems" src="https://img.shields.io/badge/LeetCode-180%2B_Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-<img alt="50+ SQL problems" src="https://img.shields.io/badge/SQL-50%2B_Problems-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</div><div align="center"><a href="https://readme-typing-svg.demolab.com"><img alt="Animated sign-off" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1200&color=00C8FF&center=true&vCenter=true&repeat=true&width=680&lines=Automate+%E2%80%A2+Deploy+%E2%80%A2+Monitor+%E2%80%A2+Scale;Always+Learning%2C+Always+Building" /></a>
-<img width="100%" alt="Footer wave" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:0066CC,100:0D1117&height=110&section=footer" /></div>
+</div>
+
+## 🏆 Achievements & Learning
+
+- 🥈 **2nd place** — Pixel to Page 24-Hour Challenge
+- 🏅 **5th place among 300+ teams** — National-Level Hackathon
+- ☁️ **AWS Cloud Practitioner Essentials** — completed learning course
+- 📜 **TCS iON Career Edge – Young Professional**
+- 📚 **Fundamentals of Cloud Computing – Udemy**
+
+## 🧩 Problem Solving
+
+<div align="center">
+<a href="https://leetcode.com/u/iamdharsharnt/"><img src="https://img.shields.io/badge/LeetCode-180%2B_Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="180+ LeetCode problems" /></a>
+<img src="https://img.shields.io/badge/SQL-50%2B_Problems-4479A1?style=for-the-badge" alt="50+ SQL problems" />
+</div>
+
+---
+
+<div align="center">
+<img src="./assets/dharshan-footer.svg" alt="Automate Deploy Monitor Scale" width="100%" />
+</div>
