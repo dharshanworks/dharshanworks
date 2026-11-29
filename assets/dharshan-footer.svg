@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="115" viewBox="0 0 1200 115" role="img" aria-label="Blue gradient waves">
-<defs><linearGradient id="one" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#07233F"/><stop offset=".5" stop-color="#0066CC"/><stop offset="1" stop-color="#00BFFF"/></linearGradient><linearGradient id="two" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#0066CC"/><stop offset="1" stop-color="#034268"/></linearGradient></defs>
-<path d="M0 45C240 90 405 5 625 53S970 80 1200 30V115H0Z" fill="url(#one)" opacity=".55"/><path d="M0 78C238 22 440 116 695 73C907 38 1080 85 1200 58V115H0Z" fill="url(#two)" opacity=".85"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 118" role="img" aria-label="Automate Deploy Monitor Scale">
+<defs><linearGradient id="bg" x2="1" y2="0"><stop stop-color="#0b1425"/><stop offset="0.5" stop-color="#11314c"/><stop offset="1" stop-color="#0b1425"/></linearGradient><linearGradient id="accent" x2="1" y2="0"><stop stop-color="#27d7f7"/><stop offset="1" stop-color="#276bb7"/></linearGradient></defs>
+<rect width="1080" height="118" rx="18" fill="url(#bg)"/><path d="M0 82Q180 48 360 81T720 81T1080 81V118H0Z" fill="#0f314d" opacity=".75"/>
+<path d="M0 103Q180 69 360 103T720 103T1080 103" fill="none" stroke="url(#accent)" stroke-width="2" opacity=".65"/>
+<text x="540" y="51" text-anchor="middle" fill="#daf7ff" font-size="26" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">AUTOMATE  •  DEPLOY  •  MONITOR  •  SCALE</text>
 </svg>
