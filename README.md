@@ -1,365 +1,63 @@
-<!--
-╔══════════════════════════════════════════════════════════════════════╗
-║                    GITHUB PROFILE README                           ║
-║                                                                      ║
-║  Replace all placeholders with your personal information.             ║
-║  Repository name: YOUR_USERNAME                                      ║
-║  Theme: Premium Pink | Responsive | Light & Dark                     ║
-╚══════════════════════════════════════════════════════════════════════╝
--->
+<!-- GitHub Profile README for github.com/dharshanworks --><div align="center"><img width="100%" alt="Dharshan | Cloud and DevOps" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0066CC,100:00D4FF&height=240&section=header&text=Hi%2C%20I%27m%20Dharshan%20%F0%9F%91%8B&fontSize=45&fontColor=FFFFFF&fontAlignY=38&desc=Cloud%20%26%20DevOps%20Engineer&descSize=22&descAlignY=60&animation=fadeIn" /><a href="https://git.io/typing-svg">
+  <img alt="Animated introduction" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=00C8FF&center=true&vCenter=true&repeat=true&width=700&lines=AWS+%7C+Docker+%7C+Kubernetes;Terraform+%7C+Jenkins+%7C+ArgoCD;Automate+%E2%80%A2+Deploy+%E2%80%A2+Monitor+%E2%80%A2+Scale;Building+Cloud-Native+Solutions+%E2%98%81%EF%B8%8F" />
+</a><a href="https://github.com/dharshanworks"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://linkedin.com/in/iamdharsharnt"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://leetcode.com/u/iamdharsharnt/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
 
-<!-- ===================== HERO BANNER ===================== -->
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=dharshanworks&style=flat-square&color=00C8FF" />
+<img alt="Followers" src="https://img.shields.io/github/followers/dharshanworks?label=Followers&style=flat-square&color=0066CC" /></div>👨‍💻 About Me
+🎓 B.Tech Information Technology student, focused on Cloud & DevOps Engineering.
 
+☁️ Building hands-on projects with AWS, Kubernetes, CI/CD, Terraform, and observability. I enjoy taking applications from local development to repeatable cloud deployments.
+🛠️ Tech Stack
+<div align="center">☁️ Cloud & Infrastructure
+<img alt="AWS, Docker, Kubernetes, Terraform, Linux, Nginx" src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,linux,nginx&theme=dark" />
+<img alt="EC2" src="https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white" />
+<img alt="EKS" src="https://img.shields.io/badge/EKS-FF9900?style=for-the-badge&logo=amazoneks&logoColor=white" />
+<img alt="ECR" src="https://img.shields.io/badge/ECR-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+<img alt="S3" src="https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" />
+<img alt="IAM" src="https://img.shields.io/badge/IAM-DD344C?style=for-the-badge" />
+<img alt="VPC" src="https://img.shields.io/badge/VPC-232F3E?style=for-the-badge" />
+<img alt="CloudWatch" src="https://img.shields.io/badge/CloudWatch-FF4F8B?style=for-the-badge&logo=amazoncloudwatch&logoColor=white" />⚙️ CI/CD, GitOps & Monitoring
+<img alt="Git, GitHub, GitHub Actions, Jenkins, Prometheus, Grafana" src="https://skillicons.dev/icons?i=git,github,githubactions,jenkins,prometheus,grafana&theme=dark" />
+<img alt="Argo CD" src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" />
+<img alt="Helm" src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" />
+<img alt="ELK Stack" src="https://img.shields.io/badge/ELK_Stack-005571?style=for-the-badge&logo=elastic&logoColor=white" />
+<img alt="Docker Compose" src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" />💻 Languages & Application Development
+<img alt="Java, Python, JavaScript, TypeScript, React, Node.js, Express, FastAPI" src="https://skillicons.dev/icons?i=java,python,js,ts,react,nodejs,express,fastapi&theme=dark&perline=8" />
+🗄️ Databases & Messaging
+<img alt="PostgreSQL, MySQL, MongoDB, Redis, Kafka" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,kafka&theme=dark" /></div>🚀 Featured Projects
+<div align="center"><a href="https://github.com/dharshanworks/E-commerce-Cloud-Application">
+  <img alt="CloudCart repository card" src="https://github-readme-stats.vercel.app/api/pin/?username=dharshanworks&repo=E-commerce-Cloud-Application&theme=tokyonight&hide_border=true" />
+</a>
+<a href="https://github.com/dharshanworks/AI-KnowledgeOps-Platform">
+  <img alt="AI KnowledgeOps repository card" src="https://github-readme-stats.vercel.app/api/pin/?username=dharshanworks&repo=AI-KnowledgeOps-Platform&theme=tokyonight&hide_border=true" />
+</a></div>☁️ CloudCart — AWS EKS E-Commerce Deployment
+Containerized MERN application • Terraform infrastructure • ECR/EKS deployment • Jenkins CI/CD • ArgoCD GitOps • Prometheus/Grafana monitoring
+ 
+
+🤖 AI-KnowledgeOps — Cloud-Native AI Knowledge Platform
+FastAPI • RAG/FAISS • Kafka/Redis • Docker • AWS • Pytest • Prometheus/Grafana
+
+📊 GitHub Analytics
+<div align="center"><img alt="Dharshan's GitHub stats" height="165" src="https://github-readme-stats.vercel.app/api?username=dharshanworks&show_icons=true&theme=tokyonight&hide_border=true" />
+<img alt="Most used languages" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dharshanworks&layout=compact&theme=tokyonight&hide_border=true" />
+<img alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=dharshanworks&theme=tokyonight&hide_border=true" />
+<img width="96%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=dharshanworks&theme=tokyo-night&hide_border=true" /></div>🐍 Contribution Snake
+<!-- Run .github/workflows/snake.yml once to generate these SVG files on the output branch. -->
 <div align="center">
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=YOUR_NAME&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Cloud%20%7C%20Technology%20Enthusiast&descAlignY=60&descSize=18&animation=fadeIn">
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=YOUR_NAME&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Cloud%20%7C%20Technology%20Enthusiast&descAlignY=60&descSize=18&animation=fadeIn">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=YOUR_NAME&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Cloud%20%7C%20Technology%20Enthusiast&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Pink GitHub profile banner"/>
-  </picture>
-
-  <h1>
-    Hey there, I'm YOUR_NAME 👋
-  </h1>
-
-  <a href="https://git.io/typing-svg">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;I'm+a+YOUR_ROLE;Passionate+about+YOUR_INTEREST;Building+things+that+make+a+difference"
-      alt="Typing SVG"
-    />
-  </a>
-
-  <br/>
-
-  <!-- ===================== PROFILE BADGES ===================== -->
-
-  <a href="https://github.com/YOUR_USERNAME?tab=followers">
-    <img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=for-the-badge&color=EF93C4&labelColor=1C1C1C" alt="GitHub followers"/>
-  </a>
-  <a href="https://github.com/YOUR_USERNAME?tab=repositories">
-    <img src="https://img.shields.io/github/stars/YOUR_USERNAME?label=Stars&style=for-the-badge&color=F8BBD0&labelColor=1C1C1C" alt="GitHub stars"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=FF69B4&style=for-the-badge" alt="Profile views"/>
-
-  <br/><br/>
-
-  <img src="https://img.shields.io/badge/Open%20To-Opportunities-EF93C4?style=flat-square&logo=github&logoColor=white" alt="Open to opportunities"/>
-  <img src="https://img.shields.io/badge/Always-Learning-F8BBD0?style=flat-square&logo=bookstack&logoColor=white" alt="Always learning"/>
-
-</div>
-
----
-
-<!-- ===================== ABOUT ME ===================== -->
-
-<h2 align="center">✨ About Me</h2>
-
-<table>
-  <tr>
-    <td width="65%" valign="middle">
-
-      ### Hi, I'm YOUR_NAME!
-
-      I'm a **YOUR_ROLE** passionate about building meaningful digital experiences and exploring modern technologies.
-
-      - 🎓 Currently pursuing / working as **YOUR_CURRENT_STATUS**
-      - 💻 Interested in **YOUR_PRIMARY_TECHNOLOGY**
-      - ☁️ Exploring **YOUR_SECONDARY_INTEREST**
-      - 🚀 Building projects that solve real-world problems
-      - 📚 Constantly learning and improving my skills
-      - 🎯 Goal: **YOUR_LONG_TERM_GOAL**
-      - 📍 Based in **YOUR_LOCATION**
-
-      <br/>
-
-      <strong>💬 Ask me about:</strong> YOUR_EXPERTISE
-
-      <strong>⚡ Fun fact:</strong> YOUR_FUN_FACT
-
-    </td>
-    <td width="35%" align="center" valign="middle">
-
-      <img
-        src="https://YOUR_IMAGE_URL"
-        width="100%"
-        alt="YOUR_NAME profile illustration"
-      />
-
-    </td>
-  </tr>
-</table>
-
----
-
-<!-- ===================== TECH STACK ===================== -->
-
-<h2 align="center">🛠️ Tech Stack</h2>
-
-<div align="center">
-
-  <p><strong>Languages</strong></p>
-
-  <img src="https://skillicons.dev/icons?i=YOUR_LANGUAGES&theme=light" alt="Programming languages" />
-
-  <br/><br/>
-
-  <p><strong>Frontend Development</strong></p>
-
-  <img src="https://skillicons.dev/icons?i=YOUR_FRONTEND_TOOLS&theme=light" alt="Frontend technologies" />
-
-  <br/><br/>
-
-  <p><strong>Backend Development</strong></p>
-
-  <img src="https://skillicons.dev/icons?i=YOUR_BACKEND_TOOLS&theme=light" alt="Backend technologies" />
-
-  <br/><br/>
-
-  <p><strong>Cloud & DevOps</strong></p>
-
-  <img src="https://skillicons.dev/icons?i=YOUR_CLOUD_DEVOPS_TOOLS&theme=light" alt="Cloud and DevOps technologies" />
-
-  <br/><br/>
-
-  <p><strong>Databases & Tools</strong></p>
-
-  <img src="https://skillicons.dev/icons?i=YOUR_DATABASES_TOOLS&theme=light" alt="Databases and development tools" />
-
-</div>
-
----
-
-<!-- ===================== GITHUB STATISTICS ===================== -->
-
-<h2 align="center">📊 GitHub Analytics</h2>
-
-<div align="center">
-
-  <a href="https://github.com/YOUR_USERNAME">
-    <img
-      height="180"
-      src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=00000000&rank_icon=github"
-      alt="YOUR_NAME GitHub statistics"
-    />
-  </a>
-
-  <a href="https://github.com/YOUR_USERNAME">
-    <img
-      height="180"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=00000000"
-      alt="YOUR_NAME most used languages"
-    />
-  </a>
-
-</div>
-
-<br/>
-
-<!-- ===================== STREAK ===================== -->
-
-<h3 align="center">🔥 Contribution Streak</h3>
-
-<div align="center">
-
-  <img
-    src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=transparent&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0&stroke=EF93C4&currStreakNum=FF69B4&sideNums=FF69B4"
-    alt="GitHub contribution streak"
-  />
-
-</div>
-
-<br/>
-
-<!-- ===================== ACTIVITY GRAPH ===================== -->
-
-<h3 align="center">📈 Contribution Activity</h3>
-
-<div align="center">
-
-  <a href="https://github.com/YOUR_USERNAME">
-    <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=00000000&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&area_color=EF93C4&hide_border=true&custom_title=YOUR_NAME%20Contribution%20Graph"
-      width="100%"
-      alt="GitHub contribution activity graph"
-    />
-  </a>
-
-</div>
-
----
-
-<!-- ===================== FEATURED PROJECTS ===================== -->
-
-<h2 align="center">🚀 Featured Projects</h2>
-
-<div align="center">
-
-  <a href="https://github.com/YOUR_USERNAME/YOUR_PROJECT_1">
-    <img
-      src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_1&theme=transparent&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0"
-      alt="Featured project 1"
-    />
-  </a>
-
-  <a href="https://github.com/YOUR_USERNAME/YOUR_PROJECT_2">
-    <img
-      src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_2&theme=transparent&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0"
-      alt="Featured project 2"
-    />
-  </a>
-
-  <br/>
-
-  <a href="https://github.com/YOUR_USERNAME/YOUR_PROJECT_3">
-    <img
-      src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_3&theme=transparent&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0"
-      alt="Featured project 3"
-    />
-  </a>
-
-  <a href="https://github.com/YOUR_USERNAME/YOUR_PROJECT_4">
-    <img
-      src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_4&theme=transparent&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0"
-      alt="Featured project 4"
-    />
-  </a>
-
-  <br/><br/>
-
-  <a href="https://github.com/YOUR_USERNAME?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20All%20Projects-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Explore all projects"/>
-  </a>
-
-</div>
-
----
-
-<!-- ===================== CONTRIBUTION SNAKE ===================== -->
-
-<h2 align="center">🐍 Contribution Snake</h2>
-
-<div align="center">
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg">
-    <img
-      alt="GitHub contribution snake animation"
-      src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg"
-      width="100%"
-    />
-  </picture>
-
-</div>
-
-<!--
-GitHub Action Setup:
-
-1. Create a workflow file:
-   .github/workflows/snake.yml
-
-2. Add the following workflow:
-
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: YOUR_USERNAME
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=FF69B4&color_dots=#F8BBD0,#EF93C4,#FF69B4,#EC4899,#DB2777
-
-      - name: Push Snake to Output Branch
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-3. Go to:
-   Repository → Settings → Actions → General
-
-4. Enable:
-   Read and write permissions
-
-5. Run the workflow manually once.
-
-6. The generated snake will appear in the output branch.
--->
-
----
-
-<!-- ===================== CONNECT ===================== -->
-
-<h2 align="center">🌐 Let's Connect</h2>
-
-<div align="center">
-
-  <p>
-    I'm always open to connecting, collaborating, and discussing interesting ideas.
-  </p>
-
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
-    <img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-
-  <a href="https://x.com/YOUR_X_USERNAME">
-    <img src="https://img.shields.io/badge/X-FF69B4?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-  </a>
-
-  <a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/">
-    <img src="https://img.shields.io/badge/Instagram-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-
-  <a href="https://www.tiktok.com/@YOUR_TIKTOK_USERNAME">
-    <img src="https://img.shields.io/badge/TikTok-FF69B4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-  </a>
-
-  <a href="https://www.youtube.com/@YOUR_YOUTUBE_USERNAME">
-    <img src="https://img.shields.io/badge/YouTube-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-  </a>
-
-  <a href="mailto:YOUR_EMAIL@example.com">
-    <img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-
-</div>
-
----
-
-<!-- ===================== FOOTER ===================== -->
-
-<div align="center">
-
-  <h3>💖 Thanks for visiting my profile!</h3>
-
-  <p>
-    <i>Keep learning. Keep building. Keep growing.</i>
-  </p>
-
-  <br/>
-
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer&animation=fadeIn"
-    width="100%"
-    alt="Pink waving footer"
-  />
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dharshanworks/dharshanworks/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dharshanworks/dharshanworks/output/github-snake.svg" />
+  <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/dharshanworks/dharshanworks/output/github-snake.svg" />
+</picture>
+</div>🏆 Achievements
+<div align="center"><img alt="Second place Pixel to Page" src="https://img.shields.io/badge/%F0%9F%A5%88_2nd_Place-Pixel_to_Page-FFD700?style=for-the-badge" />
+<img alt="Fifth place in national-level hackathon" src="https://img.shields.io/badge/%F0%9F%8F%85_5th_Place-National_Hackathon-0088CC?style=for-the-badge" />
+<img alt="AWS Cloud Practitioner Essentials" src="https://img.shields.io/badge/AWS-Cloud_Practitioner_Essentials-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+<img alt="TCS iON Young Professional" src="https://img.shields.io/badge/TCS_iON-Young_Professional-1E88E5?style=for-the-badge" />
+<img alt="Cloud Computing Udemy" src="https://img.shields.io/badge/Udemy-Cloud_Computing-A435F0?style=for-the-badge&logo=udemy&logoColor=white" /></div>🧩 Problem Solving
+<div align="center"><a href="https://leetcode.com/u/iamdharsharnt/"><img alt="180+ LeetCode problems" src="https://img.shields.io/badge/LeetCode-180%2B_Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+<img alt="50+ SQL problems" src="https://img.shields.io/badge/SQL-50%2B_Problems-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</div><div align="center"><a href="https://readme-typing-svg.demolab.com"><img alt="Animated sign-off" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1200&color=00C8FF&center=true&vCenter=true&repeat=true&width=680&lines=Automate+%E2%80%A2+Deploy+%E2%80%A2+Monitor+%E2%80%A2+Scale;Always+Learning%2C+Always+Building" /></a>
+<img width="100%" alt="Footer wave" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:0066CC,100:0D1117&height=110&section=footer" /></div>
