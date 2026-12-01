@@ -100,14 +100,19 @@ I'm **Dharshan R**, a **B.Tech Information Technology student** focused on **Clo
   <img src="./assets/devops-terminal.gif" width="100%" alt="Animated Docker, Terraform and Kubernetes delivery commands" />
 </div>
 
-## GitHub Activity
+
+## 📊 GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dharshanworks&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dharshanworks&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used public repository languages" height="160" />
-  <br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dharshanworks&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph" width="96%" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dharshanworks&theme=tokyonight" height="165" alt="GitHub Stats" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dharshanworks&theme=tokyonight" height="165" alt="Top Languages" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dharshanworks&theme=tokyonight" width="95%" alt="GitHub Activity" />
+
 </div>
+
 
 ## Contribution Snake
 
